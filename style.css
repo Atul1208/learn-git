@@ -1,0 +1,22 @@
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+body {
+    background-color: black;
+}
+
+#valueBox {
+    display: flex;
+    justify-content: center;
+    width: 20px;
+    background-color: aqua;
+}
+
+#logicBtns {
+    margin-top: 5px;
+}
