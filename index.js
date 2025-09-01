@@ -1,3 +1,4 @@
+// Tracking in both Github and BitBucket
 // Reference of all visual elements
 const valueBox = document.querySelector("#valueBox");
 const plusBtn = document.querySelector("#plusBtn");
